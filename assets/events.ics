@@ -6,27 +6,27 @@ METHOD:PUBLISH
 X-WR-CALNAME:UFC Events
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-december-05-2026@ufc.com
-DTSTAMP:20261122T054329Z
+DTSTAMP:20261129T061811Z
 DTSTART:20261205T180000Z
 DTEND:20261205T220000Z
 SUMMARY:UFC Fight Night: Adesanya vs Magomedov
 LOCATION:The Venue\, Riyadh Saudi Arabia
-DESCRIPTION:Main Card:\n• Israel Adesanya (Nigeria) vs Shara Magomedov (Russia) - Middleweight Bout [-165 / +140]\n• Ian Machado Garry (Ireland) vs Yaroslav Amosov (Ukraine) - Welterweight Bout [-190 / +160]\n• Serghei Spivac (Moldova) vs Mario Pinto (Portugal) - Heavyweight Bout [- / -]\n• Levan Chokheli (Georgia) vs Islam Dulatov (Türkiye) - Welterweight Bout [- / -]\n• Mairon Santos (Brazil) vs Akbar Abdullaev (Kyrgyzstan) - Lightweight Bout [- / -]\n• Magomed Tuchalov (Russia) vs Ion Cutelaba (Moldova) - Light Heavyweight Bout [- / -]\n• Bruno Silva (Brazil) vs Jafel Filho (Brazil) - Flyweight Bout [- / -]\n• Uran Satybaldiev (Kyrgyzstan) vs Ivan Gnizditskiy - Light Heavyweight Bout [- / -]\n• Marco Tulio (Brazil) vs JunYong Park (South Korea) - Middleweight Bout [- / -]\n• Pavel Andrusca (Moldova) vs Mahammadali Osmanli (Azerbaijan) - Bantamweight Bout [- / -]\n• Modestino Rodrigues (Brazil) vs Matthieu Duclos (France) - Middleweight Bout [- / -]\n• Abdul Hussein (Finland) vs Hecher Sosa (Spain) - Bantamweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-december-05-2026
+DESCRIPTION:Main Card:\n• Israel Adesanya (Nigeria) vs Shara Magomedov (Russia) - Middleweight Bout [-160 / +135]\n• Ian Machado Garry (Ireland) vs Yaroslav Amosov (Ukraine) - Welterweight Bout [-190 / +160]\n• Levan Chokheli (Georgia) vs Islam Dulatov (Türkiye) - Welterweight Bout [+185 / -225]\n• Serghei Spivac (Moldova) vs Mario Pinto (Portugal) - Heavyweight Bout [+270 / -340]\n• Mairon Santos (Brazil) vs Akbar Abdullaev (Kyrgyzstan) - Lightweight Bout [+260 / -320]\n• Magomed Tuchalov (Russia) vs Ion Cutelaba (Moldova) - Light Heavyweight Bout [-185 / +155]\n• Luke Riley (England) vs Gabriel Santos (Brazil) - Featherweight Bout [- / -]\n• Bruno Silva (Brazil) vs Jafel Filho (Brazil) - Flyweight Bout [+125 / -150]\n• Uran Satybaldiev (Kyrgyzstan) vs Ivan Gnizditskiy - Light Heavyweight Bout [+105 / -125]\n• Marco Tulio (Brazil) vs JunYong Park (South Korea) - Middleweight Bout [-190 / +160]\n• Pavel Andrusca (Moldova) vs Mahammadali Osmanli (Azerbaijan) - Bantamweight Bout [-135 / +115]\n• Modestino Rodrigues (Brazil) vs Matthieu Duclos (France) - Middleweight Bout [+125 / -150]\n• Abdul Hussein (Finland) vs Hecher Sosa (Spain) - Bantamweight Bout [-155 / +130]\n• Mateusz Rębecki (Poland) vs Elves Brener (Brazil) - Lightweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-december-05-2026
 URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-335@ufc.com
-DTSTAMP:20261122T054329Z
+DTSTAMP:20261129T061811Z
 DTSTART:20261213T020000Z
 DTEND:20261213T060000Z
 SUMMARY:UFC 335: Oliveira vs Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, NV United States
-DESCRIPTION:Main Card:\n• Charles Oliveira (Brazil) vs Diego Lopes (Brazil) - Lightweight Bout [-165 / +140]\n• Alex Pereira (Brazil) vs Sergei Pavlovich (Russia) -  [+175 / -210]\n• Brandon Moreno (Mexico) vs Charles Johnson (United States) -  [- / -]\n• Kyler Phillips (United States) vs Ethyn Ewing (United States) - Bantamweight Bout [- / -]\n• Damian Pinas (Aruba) vs Baisangur Susurkaev (Russia) -  [- / -]\n• Quentin Pasley (United States) vs Junior Tafa (Australia) - Light Heavyweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-335
+DESCRIPTION:Main Card:\n• Charles Oliveira (Brazil) vs Diego Lopes (Brazil) - Lightweight Bout [-150 / +125]\n• Alex Pereira (Brazil) vs Sergei Pavlovich (Russia) - Heavyweight Bout [+160 / -190]\n• Brandon Moreno (Mexico) vs Charles Johnson (United States) - Flyweight Bout [- / -]\n• Damian Pinas (Aruba) vs Baisangur Susurkaev (Russia) - Middleweight Bout [- / -]\n• Kyler Phillips (United States) vs Ethyn Ewing (United States) - Bantamweight Bout [- / -]\n• Jacqueline Cavalcanti (Portugal) vs Michelle Montague (New Zealand) - Women's Bantamweight Bout [- / -]\n• Quentin Pasley (United States) vs Junior Tafa (Australia) - Light Heavyweight Bout [- / -]\n• Roque Conceicao (Brazil) vs Nilson Rojas (Peru) - Flyweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-335
 URL:https://www.ufc.com/event/ufc-335
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-january-16-2027@ufc.com
-DTSTAMP:20261122T054329Z
+DTSTAMP:20261129T061811Z
 DTSTART:20270117T010000Z
 DTEND:20270117T050000Z
 SUMMARY:UFC Fight Night: Rodriguez vs Garcia
@@ -36,42 +36,52 @@ URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-january-23-2027@ufc.com
-DTSTAMP:20261122T054329Z
+DTSTAMP:20261129T061811Z
 DTSTART:20270124T010000Z
 DTEND:20270124T050000Z
-SUMMARY:UFC Fight Night: Bonfim vs Brady
+SUMMARY:UFC Fight Night: Brady vs Bonfim
 LOCATION:Meta APEX\, Las Vegas\, NV United States
-DESCRIPTION:Main Card:\n• Gabriel Bonfim (Brazil) vs Sean Brady (United States) -  [-130 / +110]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-january-23-2027
+DESCRIPTION:Main Card:\n• Sean Brady (United States) vs Gabriel Bonfim (Brazil) - Welterweight Bout [-130 / +110]\n• Pat Sabatini (United States) vs Vinicius Oliveira (Brazil) - Featherweight Bout [- / -]\n• Neil Magny (United States) vs Daniil Donchenko (Ukraine) - Welterweight Bout [- / -]\n• Azamat Bekoev (Russia) vs Eric McConico (United States) - Middleweight Bout [- / -]\n• Yadier del Valle (Cuba) vs Ezra Elliot (United States) - Featherweight Bout [- / -]\n• Trent Miller (United States) vs Nick Klein (United States) - Middleweight Bout [- / -]\n• Ramon Taveras (United States) vs Roman Puga (United States) - Featherweight Bout [- / -]\n• Jamall Emmers (United States) vs Ramiro Jimenez (Mexico) - Featherweight Bout [- / -]\n• Anna Melisano (United States) vs Marina Spasić (Serbia) - Women's Strawweight Bout [- / -]\n• Ty Miller (United States) vs Christopher Alvidrez (United States) - Welterweight Bout [- / -]\n• Smilla Sundell (Sweden) vs Melissa Mullins (England) - Women's Bantamweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-january-23-2027
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-336@ufc.com
-DTSTAMP:20261122T054329Z
+DTSTAMP:20261129T061811Z
 DTSTART:20270131T020000Z
 DTEND:20270131T060000Z
 SUMMARY:UFC 336: Van vs Kape
 LOCATION:Scotiabank Arena\, Toronto ON Canada
-DESCRIPTION:Main Card:\n• Joshua Van (Myanmar) vs Manel Kape (Portugal) -  [-135 / +115]\n• Carlos Prates (Brazil) vs Michael Morales (Ecuador) -  [-155 / +130]\n• Lance Gibson Jr. (Canada) vs Michael Johnson (United States) -  [- / -]\n• Serhiy Sidey (Ukraine) vs Louis Lee Scott (England) -  [- / -]\n• Cam Nelson (Canada) vs Sean Clancy Jr. (Scotland) -  [- / -]\n\nMore info: https://www.ufc.com/event/ufc-336
+DESCRIPTION:Main Card:\n• Joshua Van (Myanmar) vs Manel Kape (Portugal) - Flyweight Title Bout [-135 / +115]\n• Carlos Prates (Brazil) vs Michael Morales (Ecuador) - Welterweight Interim Title Bout [-155 / +130]\n• Lance Gibson Jr. (Canada) vs Michael Johnson (United States) - Lightweight Bout [- / -]\n• Tanner Boser (Canada) vs José Montanha (Brazil) - Heavyweight Bout [- / -]\n• Marc-Andre Barriault (Canada) vs Tresean Gore (United States) - Middleweight Bout [- / -]\n• Gable Steveson (United States) vs Terrance Chatman (United States) - Heavyweight Bout [- / -]\n• Serhiy Sidey (Ukraine) vs Louis Lee Scott (England) - Bantamweight Bout [- / -]\n• Cam Nelson (Canada) vs Sean Clancy Jr. (Scotland) - Welterweight Bout [- / -]\n• Julien Leblanc (Canada) vs Vlasto Čepo (Slovakia) - Middleweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-336
 URL:https://www.ufc.com/event/ufc-336
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-february-06-2027@ufc.com
-DTSTAMP:20261122T054329Z
-DTSTART:20270206T220000Z
-DTEND:20270207T020000Z
+DTSTAMP:20261129T061811Z
+DTSTART:20270207T010000Z
+DTEND:20270207T050000Z
 SUMMARY:UFC Fight Night: Salkilld vs Saint Denis
 LOCATION:Afterpay Arena\, Sydney Olympic Park NSW Australia
-DESCRIPTION:Main Card:\n• Quillan Salkilld (Australia) vs Benoît Saint Denis (France) -  [-275 / +225]\n• Bogdan Guskov (Uzbekistan) vs Robert Whittaker (Australia) -  [+120 / -142]\n• Jonathan Micallef (Australia) vs Sam Patterson (England) -  [- / -]\n• Marwan Rahiki (Morocco) vs JooSang Yoo (South Korea) -  [- / -]\n• Kaan Ofli (Australia) vs Joanderson Brito (Brazil) -  [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-06-2027
+DESCRIPTION:Main Card:\n• Quillan Salkilld (Australia) vs Benoît Saint Denis (France) - Lightweight Bout [-275 / +225]\n• Bogdan Guskov (Uzbekistan) vs Robert Whittaker (Australia) - Light Heavyweight Bout [+120 / -142]\n• Jonathan Micallef (Australia) vs Sam Patterson (England) - Welterweight Bout [- / -]\n• Marwan Rahiki (Morocco) vs JooSang Yoo (South Korea) - Featherweight Bout [- / -]\n• Kaan Ofli (Australia) vs Joanderson Brito (Brazil) - Featherweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-06-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-february-13-2027@ufc.com
-DTSTAMP:20261122T054329Z
+DTSTAMP:20261129T061811Z
 DTSTART:20270213T220000Z
 DTEND:20270214T020000Z
 SUMMARY:UFC Fight Night: Pyfer vs Nickal
 LOCATION:Rocket Arena\, Cleveland\, OH United States
-DESCRIPTION:Main Card:\n• Joe Pyfer (United States) vs Bo Nickal (United States) -  [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-13-2027
+DESCRIPTION:Main Card:\n• Joe Pyfer (United States) vs Bo Nickal (United States) - Middleweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-13-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:-event-ufc-337@ufc.com
+DTSTAMP:20261129T061811Z
+DTSTART:20270220T220000Z
+DTEND:20270221T020000Z
+SUMMARY:UFC 337: TBD vs TBD
+LOCATION:Kia Center\, Orlando\, FL United States
+DESCRIPTION:Main Card:\n\nMore info: https://www.ufc.com/event/ufc-337
+URL:https://www.ufc.com/event/ufc-337
 END:VEVENT
 END:VCALENDAR
