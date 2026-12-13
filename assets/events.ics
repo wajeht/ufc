@@ -6,27 +6,27 @@ METHOD:PUBLISH
 X-WR-CALNAME:UFC Events
 BEGIN:VEVENT
 UID:-event-ufc-335@ufc.com
-DTSTAMP:20261206T002600Z
+DTSTAMP:20261213T121831Z
 DTSTART:20261213T020000Z
 DTEND:20261213T060000Z
 SUMMARY:UFC 335: Oliveira vs Lopes
 LOCATION:T-Mobile Arena\, Las Vegas\, NV United States
-DESCRIPTION:Main Card:\n• Charles Oliveira (Brazil) vs Diego Lopes (Brazil) - Lightweight Bout [-150 / +125]\n• Alex Pereira (Brazil) vs Sergei Pavlovich (Russia) - Heavyweight Bout [+160 / -190]\n• Brandon Moreno (Mexico) vs Charles Johnson (United States) - Flyweight Bout [-225 / +185]\n• Damian Pinas (Aruba) vs Chris Ewert (Chile) - Light Heavyweight Bout [-1000 / +650]\n• Kyler Phillips (United States) vs Ethyn Ewing (United States) - Bantamweight Bout [+220 / -275]\n• Chase Hooper (United States) vs Chris Padilla (United States) - Lightweight Bout [+185 / -225]\n• Chris Gutierrez (United States) vs Cody Haddon (Australia) - Bantamweight Bout [+265 / -330]\n• Quentin Pasley (United States) vs Junior Tafa (Australia) - Light Heavyweight Bout [-350 / +275]\n• Jacqueline Cavalcanti (Portugal) vs Michelle Montague (New Zealand) - Women's Bantamweight Bout [+120 / -145]\n• Roque Conceicao (Brazil) vs Nilson Rojas (Peru) - Flyweight Bout [-245 / +200]\n\nMore info: https://www.ufc.com/event/ufc-335
+DESCRIPTION:Main Card:\n• Charles Oliveira (Brazil) vs Diego Lopes (Brazil) - Lightweight Bout [-150 / +125] | Winner: Diego Lopes via KO/TKO R1 0:58\n• Alex Pereira (Brazil) vs Sergei Pavlovich (Russia) - Heavyweight Bout [+150 / -180] | Winner: Alex Pereira via KO/TKO R2 2:28\n• Brandon Moreno (Mexico) vs Charles Johnson (United States) - Flyweight Bout [-245 / +195] | Winner: Brandon Moreno via Decision - Unanimous R3 5:00\n• King Green (United States) vs Jared Gordon (United States) - Catchweight Bout [-240 / +195] | Winner: Jared Gordon via Decision - Unanimous R3 5:00\n• Damian Pinas (Aruba) vs Chris Ewert (Chile) - Light Heavyweight Bout [-1300 / +800] | Winner: Damian Pinas via KO/TKO R1 2:31\n• Kyler Phillips (United States) vs Ethyn Ewing (United States) - Bantamweight Bout [+220 / -275] | Winner: Ethyn Ewing via Decision - Unanimous R3 5:00\n• Chase Hooper (United States) vs Chris Padilla (United States) - Lightweight Bout [+160 / -190]\n• Chris Gutierrez (United States) vs Cody Haddon (Australia) - Bantamweight Bout [+280 / -360] | Winner: Cody Haddon via Submission R2 1:36\n• Quentin Pasley (United States) vs Junior Tafa (Australia) - Catchweight Bout [-340 / +270] | Winner: Junior Tafa via KO/TKO R1 3:54\n• Jacqueline Cavalcanti (Portugal) vs Michelle Montague (New Zealand) - Women's Bantamweight Bout [+135 / -160] | Winner: Michelle Montague via Submission R2 2:20\n• Malcolm Wellmaker (United States) vs John Yannis (United States) - Featherweight Bout [-160 / +135] | Winner: John Yannis via Decision - Split R3 5:00\n• Angela Hill (United States) vs Shanelle Dyer (England) - Women's Strawweight Bout [+210 / -260] | Winner: Angela Hill via Decision - Unanimous R3 5:00\n• Roque Conceição (Brazil) vs Nilson Rojas (Peru) - Flyweight Bout [-220 / +180] | Winner: Roque Conceição via Decision - Unanimous R3 5:00\n\nMore info: https://www.ufc.com/event/ufc-335
 URL:https://www.ufc.com/event/ufc-335
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-january-16-2027@ufc.com
-DTSTAMP:20261206T002600Z
+DTSTAMP:20261213T121831Z
 DTSTART:20270117T010000Z
 DTEND:20270117T050000Z
 SUMMARY:UFC Fight Night: Rodriguez vs Garcia
 LOCATION:American Airlines Center\, Dallas\, TX United States
-DESCRIPTION:Main Card:\n• Yair Rodriguez (Mexico) vs Steve Garcia (United States) - Featherweight Bout [- / -]\n• Daniel Rodriguez (United States) vs Roberto Soldić (Croatia) - Welterweight Bout [- / -]\n• Geoff Neal (United States) vs Chris Curtis (United States) - Welterweight Bout [- / -]\n• Chidi Njokuani (United States) vs Ignacio Bahamondes (Chile) - Welterweight Bout [- / -]\n• Ryan Spann (United States) vs Louie Sutherland (England) - Heavyweight Bout [- / -]\n• Kennedy Nzechukwu (Nigeria) vs Elisha Ellison (United States) - Heavyweight Bout [- / -]\n• Gilbert Urbina (United States) vs Robert Valentin (Switzerland) - Middleweight Bout [- / -]\n• Alden Coria (United States) vs Michael Aljarouj (France) - Flyweight Bout [- / -]\n• Diego Ferreira (Brazil) vs MarQuel Mederos (United States) - Lightweight Bout [- / -]\n• Magomed Zaynukov (Russia) vs Piero Guaylupo (Peru) - Lightweight Bout [- / -]\n• John Garza (United States) vs Toshiomi Kazama (Japan) - Bantamweight Bout [- / -]\n• Steven Asplund (United States) vs Gokhan Saricam (Türkiye) - Heavyweight Bout [- / -]\n• Sam Hughes (United States) vs Karolina Kowalkiewicz (Poland) - Women's Strawweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-january-16-2027
+DESCRIPTION:Main Card:\n• Yair Rodriguez (Mexico) vs Steve Garcia (United States) - Featherweight Bout [-130 / +110]\n• Daniel Rodriguez (United States) vs Roberto Soldić (Croatia) - Welterweight Bout [- / -]\n• Geoff Neal (United States) vs Chris Curtis (United States) - Welterweight Bout [- / -]\n• Chidi Njokuani (United States) vs Ignacio Bahamondes (Chile) - Welterweight Bout [- / -]\n• Ryan Spann (United States) vs Louie Sutherland (England) - Heavyweight Bout [- / -]\n• Kennedy Nzechukwu (Nigeria) vs Elisha Ellison (United States) - Heavyweight Bout [- / -]\n• Gilbert Urbina (United States) vs Robert Valentin (Switzerland) - Middleweight Bout [- / -]\n• Alden Coria (United States) vs Michael Aljarouj (France) - Flyweight Bout [- / -]\n• Diego Ferreira (Brazil) vs MarQuel Mederos (United States) - Lightweight Bout [- / -]\n• Magomed Zaynukov (Russia) vs Piero Guaylupo (Peru) - Lightweight Bout [- / -]\n• John Garza (United States) vs Toshiomi Kazama (Japan) - Bantamweight Bout [- / -]\n• Steven Asplund (United States) vs Gokhan Saricam (Türkiye) - Heavyweight Bout [- / -]\n• Sam Hughes (United States) vs Karolina Kowalkiewicz (Poland) - Women's Strawweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-january-16-2027
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-january-23-2027@ufc.com
-DTSTAMP:20261206T002600Z
+DTSTAMP:20261213T121831Z
 DTSTART:20270124T010000Z
 DTEND:20270124T050000Z
 SUMMARY:UFC Fight Night: Brady vs Bonfim
@@ -36,17 +36,17 @@ URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-336@ufc.com
-DTSTAMP:20261206T002600Z
-DTSTART:20270131T020000Z
-DTEND:20270131T060000Z
+DTSTAMP:20261213T121831Z
+DTSTART:20270131T010000Z
+DTEND:20270131T050000Z
 SUMMARY:UFC 336: Van vs Kape
 LOCATION:Scotiabank Arena\, Toronto ON Canada
-DESCRIPTION:Main Card:\n• Joshua Van (Myanmar) vs Manel Kape (Portugal) - Flyweight Title Bout [-125 / +105]\n• Carlos Prates (Brazil) vs Michael Morales (Ecuador) - Welterweight Interim Title Bout [-155 / +130]\n• Lance Gibson Jr. (Canada) vs Michael Johnson (United States) - Lightweight Bout [- / -]\n• Tanner Boser (Canada) vs José Montanha (Brazil) - Heavyweight Bout [- / -]\n• Marc-Andre Barriault (Canada) vs Tresean Gore (United States) - Middleweight Bout [- / -]\n• Gable Steveson (United States) vs Terrance Chatman (United States) - Heavyweight Bout [- / -]\n• Serhiy Sidey (Ukraine) vs Louis Lee Scott (England) - Bantamweight Bout [- / -]\n• Cam Nelson (Canada) vs Sean Clancy Jr. (Scotland) - Welterweight Bout [- / -]\n• Julien Leblanc (Canada) vs Vlasto Čepo (Slovakia) - Middleweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-336
+DESCRIPTION:Main Card:\n• Joshua Van (Myanmar) vs Manel Kape (Portugal) - Flyweight Title Bout [-130 / +110]\n• Carlos Prates (Brazil) vs Michael Morales (Ecuador) - Welterweight Interim Title Bout [-160 / +135]\n• Lance Gibson Jr. (Canada) vs Michael Johnson (United States) - Lightweight Bout [- / -]\n• Tanner Boser (Canada) vs José Montanha (Brazil) - Heavyweight Bout [- / -]\n• Marc-Andre Barriault (Canada) vs Tresean Gore (United States) - Middleweight Bout [- / -]\n• Gable Steveson (United States) vs Terrance Chatman (United States) - Heavyweight Bout [- / -]\n• Serhiy Sidey (Ukraine) vs Louis Lee Scott (England) - Bantamweight Bout [- / -]\n• Cam Nelson (Canada) vs Sean Clancy Jr. (Scotland) - Welterweight Bout [- / -]\n• Julien Leblanc (Canada) vs Vlasto Čepo (Slovakia) - Middleweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-336
 URL:https://www.ufc.com/event/ufc-336
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-february-06-2027@ufc.com
-DTSTAMP:20261206T002600Z
+DTSTAMP:20261213T121831Z
 DTSTART:20270207T010000Z
 DTEND:20270207T050000Z
 SUMMARY:UFC Fight Night: Salkilld vs Saint Denis
@@ -56,22 +56,42 @@ URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-fight-night-february-13-2027@ufc.com
-DTSTAMP:20261206T002600Z
+DTSTAMP:20261213T121831Z
 DTSTART:20270214T010000Z
 DTEND:20270214T050000Z
 SUMMARY:UFC Fight Night: Pyfer vs Nickal
 LOCATION:Rocket Arena\, Cleveland\, OH United States
-DESCRIPTION:Main Card:\n• Joe Pyfer (United States) vs Bo Nickal (United States) - Middleweight Bout [-200 / +165]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-13-2027
+DESCRIPTION:Main Card:\n• Joe Pyfer (United States) vs Bo Nickal (United States) - Middleweight Bout [-245 / +200]\n• Cody Garbrandt (United States) vs Carlos Vera (Ecuador) - Bantamweight Bout [- / -]\n• Jovan Leka (Serbia) vs Thomas Petersen (United States) - Heavyweight Bout [- / -]\n• Taner Trembley (United States) vs Manolo Zecchini (Italy) - Featherweight Bout [- / -]\n• Mitch Raposo (United States) vs Alex Perez (United States) - Flyweight Bout [- / -]\n• Sean King III (United States) vs Ollie Schmid (Hungary) - Featherweight Bout [- / -]\n• Cezary Oleksiejczuk (Poland) vs Ryan Loder (United States) - Middleweight Bout [- / -]\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-13-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:-event-ufc-337@ufc.com
-DTSTAMP:20261206T002600Z
-DTSTART:20270220T220000Z
-DTEND:20270221T020000Z
+DTSTAMP:20261213T121831Z
+DTSTART:20270221T010000Z
+DTEND:20270221T050000Z
 SUMMARY:UFC 337: TBD vs TBD
 LOCATION:Kia Center\, Orlando\, FL United States
 DESCRIPTION:Main Card:\n\nMore info: https://www.ufc.com/event/ufc-337
 URL:https://www.ufc.com/event/ufc-337
+END:VEVENT
+BEGIN:VEVENT
+UID:-event-ufc-fight-night-february-27-2027@ufc.com
+DTSTAMP:20261213T121831Z
+DTSTART:20270228T010000Z
+DTEND:20270228T050000Z
+SUMMARY:UFC Fight Night: TBD vs TBD
+LOCATION:Meta APEX\, Las Vegas\, NV United States
+DESCRIPTION:Main Card:\n\nMore info: https://www.ufc.com/event/ufc-fight-night-february-27-2027
+URL:https://www.ufc.com/event/ufc-fight-night-february-27-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:-event-ufc-fight-night-march-06-2027@ufc.com
+DTSTAMP:20261213T121831Z
+DTSTART:20270307T010000Z
+DTEND:20270307T050000Z
+SUMMARY:UFC Fight Night: TBD vs TBD
+LOCATION:Meta APEX\, Las Vegas\, NV United States
+DESCRIPTION:Main Card:\n\nMore info: https://www.ufc.com/event/ufc-fight-night-march-06-2027
+URL:https://www.ufc.com/event/ufc-fight-night-march-06-2027
 END:VEVENT
 END:VCALENDAR
