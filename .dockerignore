@@ -5,3 +5,6 @@ bin/
 .claude/
 *.md
 Makefile
+.git
+.forgejo
+.env*
